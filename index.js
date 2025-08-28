@@ -5,7 +5,12 @@ require('dotenv').config();  // Load environment variables from .env file
 // Middleware to parse JSON requests
 app.use(express.json());
 const fileupload  = require('express-fileupload');
-app.use(fileupload());
+app.use(fileupload(
+    {
+        useTempFiles: true,  // Use temporary files instead of memory for file uploads
+        tempFileDir: '/tmp/'
+    }
+));
 
 
 const PORT = process.env.PORT || 5000;
