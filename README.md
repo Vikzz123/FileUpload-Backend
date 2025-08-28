@@ -7,6 +7,7 @@ This is a simple **Node.js + Express** project that allows you to upload files f
 ## 🚀 Features
 - Upload files using REST API (`/upload` endpoint)  
 - Stores uploaded files locally in `uploads/`  
+- Handles single & multiple file uploads  
 - Easy to set up and run  
 
 ---
